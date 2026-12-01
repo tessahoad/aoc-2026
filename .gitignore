@@ -9,3 +9,4 @@ hs_err_pid*
 /target/
 /project/target/
 /.bsp/sbt.json
+/src/main/resources/inputs/
